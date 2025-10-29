@@ -10,6 +10,7 @@
   - set env variable
     - C:\Gradle\gradle-8.14.3
 - install sdk
+  - https://developer.android.com/studio/index.html#command-line-tools-only
   - ```shell
     sdkmanager --licenses
     sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
