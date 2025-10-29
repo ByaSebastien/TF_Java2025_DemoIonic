@@ -1,0 +1,14 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>scan</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-button (click)="scan()">
+    <ion-icon name="scan"></ion-icon>
+  </ion-button>
+  @if(foodResult()){
+    <ion-item>{{foodResult()?.product?.brands}} : {{foodResult()?.product?.product_name_fr}}</ion-item>
+  }
+</ion-content>

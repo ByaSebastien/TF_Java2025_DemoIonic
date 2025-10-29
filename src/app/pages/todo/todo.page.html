@@ -1,0 +1,27 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Todo list</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-item>
+    <ion-input label="Task" label-placement="floating" [(ngModel)]="taskInput"></ion-input>
+    <ion-button (click)="addTask()" [disabled]="!taskInput" color="primary" fill="outline" slot="end" size="small">
+      <ion-icon name="add"></ion-icon>
+    </ion-button>
+  </ion-item>
+  <h3 class="ion-padding">Tasks :</h3>
+  @for (task of tasks(); track task.name) {
+    <ion-item (click)="displayAction(task)">
+      <span class="ion-padding">{{task.name}}</span>
+      @if(task.checked) {
+        <ion-icon name="checkmark" color="success" slot="end"></ion-icon>
+      }
+    </ion-item>
+  } @empty {
+    <ion-item>
+      <span class="ion-padding">No task</span>
+    </ion-item>
+  }
+</ion-content>
