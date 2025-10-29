@@ -1,0 +1,7 @@
+{
+  "name": "TF_Java2025_DemoIonic",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
