@@ -1,0 +1,49 @@
+# Instalation
+
+- install ionic
+- ```shell
+  npm i -g @ionic/cli
+  ```
+- install jdk
+  - mettre la variable d env JAVA_HOME
+- intall graddle
+  - set env variable
+    - C:\Gradle\gradle-8.14.3
+- install sdk
+  - ```shell
+    sdkmanager --licenses
+    sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
+    ```
+  - set env variables 
+    - ANDROID_HOME = C:\Android
+    - PATH += %ANDROID_HOME%\cmdline-tools\latest\bin
+    - PATH += %ANDROID_HOME%\platform-tools
+    - PATH += %ANDROID_HOME%\emulator
+    - %ANDROID_HOME%\cmdline-tools\latest\bin
+    - %ANDROID_HOME%\platform-tools
+    - %ANDROID_HOME%\build-tools\34.0.0
+
+# Demarrer un projet :
+
+```shell
+ionic start <NomDeLApp>
+```
+
+# Pour avoir sur le tel en live reload
+```shell
+ionic build
+npm install @capacitor/android
+npx cap add android
+npx cap sync android
+```
+
+# Lancer le projet
+
+```shell
+ionic cap run android --external --livereload
+```
+
+
+# Acceder au debugger
+
+sur navigateur chromium : chrome://inspect
